@@ -117,7 +117,7 @@ Kulshan is the Lummi name for the mountain known colonially as Mt. Baker, meanin
 
 ## Maintained by
 
-[Mission FinOps](https://missionfinops.com) - open-source AWS audit tooling.
+[Mission FinOps](https://missionfinops.com) - open-source AWS audit tooling. Built by [Yuvdeep Singh](https://yuvdeep.com/), founder of Mission FinOps.
 
 ---
 
